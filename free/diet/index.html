@@ -69,6 +69,20 @@ footer a{margin:0 8px}
 .sticky .btn{width:100%;max-width:420px}
 .sticky.on{transform:none}
 @media(min-width:900px){.sticky{display:none}body{padding-bottom:0}}
+.callme{margin-top:26px;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:16px 18px;max-width:30em}
+.callme h3{font-size:1rem}.callme .sub{color:var(--muted);font-size:.92rem;margin:2px 0 12px}
+.callme .row{display:flex;gap:8px;flex-wrap:wrap}
+.callme .num{flex:1 1 210px;display:flex;align-items:center;border:1.5px solid var(--line);border-radius:12px;background:#fff;overflow:hidden}
+.callme .num span{padding:0 4px 0 12px;font-weight:700;color:var(--muted)}
+.callme input[type=tel]{flex:1;border:0;outline:0;font:inherit;font-size:1rem;padding:12px 12px 12px 4px;min-width:0;background:transparent}
+.callme .num:focus-within{border-color:var(--blue)}
+.callme button{display:block;width:100%;margin-top:12px;font:inherit;font-weight:800;font-size:.98rem;border:0;border-radius:12px;padding:12px 16px;background:var(--blue);color:#fff;cursor:pointer}
+.callme button[disabled]{opacity:.6;cursor:default}
+.callme label{display:flex;gap:8px;align-items:flex-start;font-size:.86rem;color:var(--muted);margin-top:10px;cursor:pointer;line-height:1.4}
+.callme label input{margin-top:3px;flex:none;width:16px;height:16px}
+.callme .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.callme .say{margin:10px 0 0;font-size:.92rem;font-weight:700;min-height:1.2em}
+.callme .say.ok{color:var(--wa)}.callme .say.err{color:#c2452f}
 
 </style>
 </head>
@@ -82,6 +96,15 @@ footer a{margin:0 8px}
 <p class="lede">Send the chart the dietitian gave you, then a photo of each meal. MeetInTune adds up protein and calories against your goal and turns the chart into a grocery list.</p>
 <a class="btn" href="https://wa.me/918147494303?text=Hi%20MeetInTune%21%20I%E2%80%99d%20like%20to%20start.%20My%20code%20is%20DIET26"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>Start free on WhatsApp</a>
 <p class="micro"><span class="free">Free.</span> No app, no card. English, हिंदी or Hinglish.</p>
+<form class="callme" novalidate>
+<h3>Or let MeetInTune message you</h3>
+<p class="sub">Leave your WhatsApp number and we’ll send you a hello.</p>
+<div class="num"><span>+91</span><input type="tel" name="phone" inputmode="tel" autocomplete="tel-national" placeholder="WhatsApp number" aria-label="Your WhatsApp number" maxlength="16"></div>
+<label><input type="checkbox" name="consent"> I agree to get WhatsApp messages from MeetInTune. I can send Stop any time.</label>
+<button type="submit">Message me on WhatsApp</button>
+<input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<p class="say" role="status" aria-live="polite"></p>
+</form>
 </div>
 <div>
 <div class="phone" role="img" aria-label="A sample WhatsApp chat with MeetInTune">
@@ -140,5 +163,18 @@ Tomorrow your chart says besan chilla. Besan is on your grocery list.</div>
 </div>
 <div class="sticky" aria-hidden="true"><a class="btn" href="https://wa.me/918147494303?text=Hi%20MeetInTune%21%20I%E2%80%99d%20like%20to%20start.%20My%20code%20is%20DIET26" tabindex="-1"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>Start free on WhatsApp</a></div>
 <script>(()=>{const b=document.querySelector('.hero .btn'),s=document.querySelector('.sticky'),c=document.querySelector('.close .btn');if(!b||!s||!('IntersectionObserver'in window)){s&&s.classList.add('on');return}const seen=new Set();const o=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?seen.add(e.target):seen.delete(e.target));s.classList.toggle('on',seen.size===0)});o.observe(b);c&&o.observe(c)})()</script>
+<script>(()=>{const f=document.querySelector('.callme');if(!f)return;const say=f.querySelector('.say'),b=f.querySelector('button');
+const tell=(t,ok)=>{say.textContent=t;say.className='say '+(ok?'ok':'err')};
+f.addEventListener('submit',async e=>{e.preventDefault();const raw=f.phone.value.replace(/[^0-9+]/g,'');
+if(raw.replace(/^\+?91/,'').replace(/^0/,'').length!==10&&!raw.startsWith('+')){tell('Please enter your 10-digit WhatsApp number.');f.phone.focus();return}
+if(!f.consent.checked){tell('Please tick the box so we can message you on WhatsApp.');return}
+b.disabled=true;tell('Sending…',true);
+const q=new URLSearchParams(location.search);
+try{const r=await fetch('https://graceful-ptarmigan-19.convex.site/start',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({phone:raw.startsWith('+')?raw:'+91'+raw.replace(/^\+?91/,'').replace(/^0/,''),consent:true,page:'diet',campaign:q.get('utm_campaign')||undefined,website:f.website.value})});
+const j=await r.json().catch(()=>({}));
+if(r.ok&&j.ok){tell(j.already?'We’ve already messaged you today. Check WhatsApp for MeetInTune.':'Done. Check WhatsApp: MeetInTune has messaged you. Tap “Start chatting”.',true);f.reset();return}
+tell(r.status===400?'That number doesn’t look right. Please check it.':'That didn’t work. Please use the green WhatsApp button above.')}
+catch(_){tell('That didn’t work. Please use the green WhatsApp button above.')}
+finally{b.disabled=false}})})()</script>
 </body>
 </html>
