@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>MeetInTune · Blood reports, in plain words</title>
+<meta name="description" content="Send a photo or PDF of a report on WhatsApp. MeetInTune says what is in range, what isn’t and what to ask the doctor, in English or Hindi. Send the next one months later and it shows what changed.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="MeetInTune · Blood reports, in plain words">
+<meta property="og:description" content="Send a photo or PDF of a report on WhatsApp. MeetInTune says what is in range, what isn’t and what to ask the doctor, in English or Hindi. Send the next one months later and it shows what changed.">
+<meta property="og:image" content="https://meetintune.com/pilot/brand/intune-profile-1024.png">
+<link rel="icon" type="image/svg+xml" href="/pilot/brand/intune-profile.svg">
+<link rel="stylesheet" href="/pilot/fonts-20261012.css">
+<style>
+@font-face{font-family:"Fraunces";font-style:normal;font-weight:600 700;font-display:swap;src:url(/pilot/images/fraunces-latin.woff2) format("woff2")}
+
+:root{--bg:#f7f6fb;--surface:#fff;--ink:#1b1d3a;--muted:#5d6080;--line:#e3e3ef;--blue:#4059dc;--blue-soft:#e8ebfd;
+--coral:#f07360;--coral-soft:#fde9e5;--chat-bg:#efeae2;--her:#d9fdd3;--bot:#fff;--wa:#117e3f;
+--display:"Fraunces",Georgia,serif;--body:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55;padding-bottom:84px}
+a{color:inherit}.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+h1,h2,h3{margin:0;text-wrap:balance}
+h1{font-family:var(--display);font-weight:700;font-size:clamp(2.1rem,6vw,3.3rem);line-height:1.06;letter-spacing:-.02em}
+h1 em{font-style:normal;color:var(--blue)}
+h2{font-family:var(--display);font-weight:700;font-size:clamp(1.6rem,4.5vw,2.3rem);line-height:1.12}
+h3{font-size:1.05rem;font-weight:800;margin-bottom:4px}
+.top{display:flex;align-items:center;justify-content:space-between;padding:16px 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.12rem;text-decoration:none}
+.logo{width:34px;height:34px;border-radius:10px;background:var(--blue);display:grid;place-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:800;border-radius:999px;text-decoration:none;background:var(--wa);color:#fff;padding:15px 26px;font-size:1.05rem;box-shadow:0 8px 24px rgba(17,126,63,.3)}
+.btn-sm{padding:9px 16px;font-size:.9rem;box-shadow:none}
+.hero{display:grid;gap:34px;padding:18px 0 46px;align-items:center}
+@media(min-width:900px){.hero{grid-template-columns:1.1fr .9fr;padding:40px 0 70px}}
+.kicker{display:inline-block;background:var(--coral-soft);color:#c2452f;font-weight:800;font-size:.85rem;padding:6px 12px;border-radius:999px;margin-bottom:16px}
+.lede{font-size:1.12rem;color:var(--muted);margin:18px 0 26px;max-width:36em}
+.micro{color:var(--muted);font-size:.92rem;margin-top:12px}
+.free{display:inline-block;font-weight:800;color:var(--wa)}
+.phone{background:var(--chat-bg);border-radius:28px;padding:0 0 16px;max-width:380px;width:100%;margin:0 auto;box-shadow:0 30px 60px rgba(27,29,58,.18);overflow:hidden;border:8px solid #1b1d3a}
+.wa-head{background:#075e54;color:#fff;display:flex;align-items:center;gap:10px;padding:12px 14px;font-weight:700}
+.wa-head .logo{width:34px;height:34px;border-radius:50%}
+.wa-head small{display:block;font-weight:500;opacity:.8;font-size:.75rem}
+.msgs{padding:14px 12px 0;display:flex;flex-direction:column;gap:8px}
+.m{max-width:86%;padding:8px 11px;border-radius:10px;font-size:.92rem;line-height:1.4;white-space:pre-line;box-shadow:0 1px 1px rgba(0,0,0,.08)}
+.m.her{align-self:flex-end;background:var(--her);border-top-right-radius:2px}
+.m.bot{align-self:flex-start;background:var(--bot);border-top-left-radius:2px}
+.sample{text-align:center;font-size:.72rem;color:var(--muted);margin-top:10px;letter-spacing:.08em}
+section{padding:46px 0}
+.grid{display:grid;gap:16px;margin-top:26px}
+@media(min-width:700px){.grid{grid-template-columns:1fr 1fr}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:20px 22px}
+.card .ico{font-size:1.6rem;display:block;margin-bottom:8px}
+.card p{margin:0;color:var(--muted)}
+.steps{counter-reset:s;display:grid;gap:14px;margin-top:24px;padding:0;list-style:none}
+@media(min-width:800px){.steps{grid-template-columns:repeat(3,1fr)}}
+.steps li{background:var(--blue-soft);border-radius:18px;padding:20px 22px;counter-increment:s}
+.steps li:before{content:counter(s);display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--blue);color:#fff;font-weight:800;margin-bottom:10px}
+.trust{display:grid;gap:12px;margin-top:24px}
+@media(min-width:800px){.trust{grid-template-columns:repeat(4,1fr)}}
+.trust div{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px;font-weight:600;font-size:.95rem}
+.trust span{font-size:1.3rem;display:block;margin-bottom:6px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-top:10px}
+summary{font-weight:800;cursor:pointer}details p{color:var(--muted);margin:10px 0 0}
+.close{text-align:center;background:var(--ink);color:#fff;border-radius:28px;padding:44px 24px;margin:20px 0 40px}
+.close h2{color:#fff}.close p{color:#c9cbe6;margin:12px auto 24px;max-width:30em}
+footer{color:var(--muted);font-size:.85rem;padding:10px 0 30px;text-align:center}
+footer a{margin:0 8px}
+.sticky{position:fixed;left:0;right:0;bottom:0;transform:translateY(110%);transition:transform .25s ease;padding:12px 16px calc(12px + env(safe-area-inset-bottom,0px));background:rgba(247,246,251,.94);backdrop-filter:blur(8px);border-top:1px solid var(--line);display:flex;justify-content:center;z-index:5}
+.sticky .btn{width:100%;max-width:420px}
+.sticky.on{transform:none}
+@media(min-width:900px){.sticky{display:none}body{padding-bottom:0}}
+
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav class="top"><a class="brand" href="/"><span class="logo"><svg width="20" height="20" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="32" r="12" fill="#f07360"/><path d="M22 72c0-18 12-26 28-26s28 8 28 26" stroke="#fff" stroke-width="11" fill="none" stroke-linecap="round"/></svg></span>MeetInTune</a><a class="btn btn-sm" href="https://wa.me/918147494303?text=Hi%20MeetInTune%21%20I%E2%80%99d%20like%20to%20start.%20My%20code%20is%20REPORT26">Start free</a></nav>
+<header class="hero">
+<div>
+<span class="kicker">Free · On WhatsApp · English or हिंदी</span>
+<h1>Blood reports, <em>in plain words.</em></h1>
+<p class="lede">Send a photo or PDF of a report on WhatsApp. MeetInTune says what is in range, what isn’t and what to ask the doctor, in English or Hindi. Send the next one months later and it shows what changed.</p>
+<a class="btn" href="https://wa.me/918147494303?text=Hi%20MeetInTune%21%20I%E2%80%99d%20like%20to%20start.%20My%20code%20is%20REPORT26"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>Start free on WhatsApp</a>
+<p class="micro"><span class="free">Free.</span> No app, no card. English, हिंदी or Hinglish.</p>
+</div>
+<div>
+<div class="phone" role="img" aria-label="A sample WhatsApp chat with MeetInTune">
+<div class="wa-head"><span class="logo"><svg width="20" height="20" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="32" r="12" fill="#f07360"/><path d="M22 72c0-18 12-26 28-26s28 8 28 26" stroke="#fff" stroke-width="11" fill="none" stroke-linecap="round"/></svg></span><div>MeetInTune<small>online</small></div></div>
+<div class="msgs">
+<div class="m her">📄 Report_Nov.pdf · “Got my report today”</div>
+<div class="m bot">I’ve read your report from 12 Nov. Two values are outside the lab’s range:
+• Haemoglobin 10.9 (range 12–15)
+• Vitamin D 14 (range 30–100)
+Everything else is in range.
+
+Want me to save questions about these for your doctor?</div>
+</div>
+<p class="sample">SAMPLE CHAT · MADE-UP DETAILS</p>
+</div>
+</div>
+</header>
+</div>
+<section><div class="wrap">
+<h2>What it does for you</h2>
+<div class="grid">
+<div class="card"><span class="ico" aria-hidden="true">🧾</span><h3>Every value, explained</h3><p>What each one measures and whether it is inside the lab’s range. It never diagnoses.</p></div>
+<div class="card"><span class="ico" aria-hidden="true">📈</span><h3>Months apart, compared</h3><p>Different labs, different units: it lines them up. “Vitamin D 14 → 18, still below range.”</p></div>
+<div class="card"><span class="ico" aria-hidden="true">❓</span><h3>Questions for the doctor</h3><p>Anything out of range becomes a question saved for your next visit.</p></div>
+<div class="card"><span class="ico" aria-hidden="true">📅</span><h3>With the cycle day</h3><p>It notes which day of your cycle each test was taken, which doctors find useful.</p></div>
+</div>
+</div></section>
+<section><div class="wrap">
+<h2>Start in under a minute</h2>
+<ol class="steps">
+<li><h3>Tap the button</h3>WhatsApp opens with a message already typed.</li>
+<li><h3>Press send</h3>You are in straight away. No form, no password.</li>
+<li><h3>Say what’s going on</h3>In your own words, a photo or a voice note. MeetInTune takes it from there.</li>
+</ol>
+<div class="trust">
+<div><span aria-hidden="true">🔒</span>Just you and MeetInTune. Never a group.</div>
+<div><span aria-hidden="true">🚫</span>No ads in the chat. Your information is never sold.</div>
+<div><span aria-hidden="true">🩺</span>Not a doctor. It never diagnoses or prescribes.</div>
+<div><span aria-hidden="true">🗑️</span>Send “Delete my data” to remove everything.</div>
+</div>
+</div></section>
+<section><div class="wrap">
+<h2>Questions</h2>
+<details><summary>Is it really free?</summary><p>Yes. MeetInTune is free right now: no card and no payment details. If that ever changes, it will tell you first, and what you have saved stays yours.</p></details>
+<details><summary>Is MeetInTune a doctor?</summary><p>No. It remembers, organises and explains in plain words, and helps you get the most from your own doctor. It never diagnoses or prescribes. In an emergency, call 112.</p></details>
+<details><summary>Who sees my messages?</summary><p>Just you and MeetInTune. It is never a group, your information is never sold, and you can send “Delete my data” at any time to remove everything.</p></details>
+<details><summary>Which languages?</summary><p>English, Hindi and Hinglish. It replies in the language you write in, and understands voice notes too.</p></details>
+<details><summary>Do I need to download anything?</summary><p>No. It is a chat on the WhatsApp you already have. Tap the button, press send, and you are in.</p></details>
+</div></section>
+<div class="wrap">
+<div class="close">
+<h2>Free on WhatsApp. Start now.</h2>
+<p>A capable big sister for your health, in the chat app you already use.</p>
+<a class="btn" href="https://wa.me/918147494303?text=Hi%20MeetInTune%21%20I%E2%80%99d%20like%20to%20start.%20My%20code%20is%20REPORT26"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>Start free on WhatsApp</a>
+</div>
+<footer>© 2026 MeetInTune · Not a medical service. In an emergency, call 112.<br>
+<a href="/">Home</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/contact.html">Contact</a><a href="/data-deletion.html">Delete my data</a></footer>
+</div>
+<div class="sticky" aria-hidden="true"><a class="btn" href="https://wa.me/918147494303?text=Hi%20MeetInTune%21%20I%E2%80%99d%20like%20to%20start.%20My%20code%20is%20REPORT26" tabindex="-1"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>Start free on WhatsApp</a></div>
+<script>(()=>{const b=document.querySelector('.hero .btn'),s=document.querySelector('.sticky'),c=document.querySelector('.close .btn');if(!b||!s||!('IntersectionObserver'in window)){s&&s.classList.add('on');return}const seen=new Set();const o=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?seen.add(e.target):seen.delete(e.target));s.classList.toggle('on',seen.size===0)});o.observe(b);c&&o.observe(c)})()</script>
+</body>
+</html>
