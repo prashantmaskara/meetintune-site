@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>MeetInTune · What it can do</title>
+<meta name="description" content="Everything MeetInTune can do for you on WhatsApp, free. Tap Try it on any one to start.">
+<meta property="og:title" content="MeetInTune · What it can do">
+<meta property="og:description" content="Everything MeetInTune can do for you on WhatsApp, free. Tap Try it on any one to start.">
+<meta property="og:image" content="https://meetintune.com/pilot/brand/intune-profile-1024.png">
+<link rel="icon" type="image/svg+xml" href="/pilot/brand/intune-profile.svg">
+<link rel="stylesheet" href="/pilot/fonts-20261012.css">
+<style>
+@font-face{font-family:"Fraunces";font-style:normal;font-weight:600 700;font-display:swap;src:url(/pilot/images/fraunces-latin.woff2) format("woff2")}
+
+:root{--bg:#f7f6fb;--surface:#fff;--ink:#1b1d3a;--muted:#5d6080;--line:#e3e3ef;--blue:#4059dc;--blue-soft:#e8ebfd;
+--coral:#f07360;--coral-soft:#fde9e5;--chat-bg:#efeae2;--her:#d9fdd3;--bot:#fff;--wa:#117e3f;
+--display:"Fraunces",Georgia,serif;--body:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55;padding-bottom:84px}
+a{color:inherit}.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+h1,h2,h3{margin:0;text-wrap:balance}
+h1{font-family:var(--display);font-weight:700;font-size:clamp(2.1rem,6vw,3.3rem);line-height:1.06;letter-spacing:-.02em}
+h1 em{font-style:normal;color:var(--blue)}
+h2{font-family:var(--display);font-weight:700;font-size:clamp(1.6rem,4.5vw,2.3rem);line-height:1.12}
+h3{font-size:1.05rem;font-weight:800;margin-bottom:4px}
+.top{display:flex;align-items:center;justify-content:space-between;padding:16px 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.12rem;text-decoration:none}
+.logo{width:34px;height:34px;border-radius:10px;background:var(--blue);display:grid;place-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:800;border-radius:999px;text-decoration:none;background:var(--wa);color:#fff;padding:15px 26px;font-size:1.05rem;box-shadow:0 8px 24px rgba(17,126,63,.3)}
+.btn-sm{padding:9px 16px;font-size:.9rem;box-shadow:none}
+.hero{display:grid;gap:34px;padding:18px 0 46px;align-items:center}
+@media(min-width:900px){.hero{grid-template-columns:1.1fr .9fr;padding:40px 0 70px}}
+.kicker{display:inline-block;background:var(--coral-soft);color:#c2452f;font-weight:800;font-size:.85rem;padding:6px 12px;border-radius:999px;margin-bottom:16px}
+.lede{font-size:1.12rem;color:var(--muted);margin:18px 0 26px;max-width:36em}
+.micro{color:var(--muted);font-size:.92rem;margin-top:12px}
+.free{display:inline-block;font-weight:800;color:var(--wa)}
+.phone{background:var(--chat-bg);border-radius:28px;padding:0 0 16px;max-width:380px;width:100%;margin:0 auto;box-shadow:0 30px 60px rgba(27,29,58,.18);overflow:hidden;border:8px solid #1b1d3a}
+.wa-head{background:#075e54;color:#fff;display:flex;align-items:center;gap:10px;padding:12px 14px;font-weight:700}
+.wa-head .logo{width:34px;height:34px;border-radius:50%}
+.wa-head small{display:block;font-weight:500;opacity:.8;font-size:.75rem}
+.msgs{padding:14px 12px 0;display:flex;flex-direction:column;gap:8px}
+.m{max-width:86%;padding:8px 11px;border-radius:10px;font-size:.92rem;line-height:1.4;white-space:pre-line;box-shadow:0 1px 1px rgba(0,0,0,.08)}
+.m.her{align-self:flex-end;background:var(--her);border-top-right-radius:2px}
+.m.bot{align-self:flex-start;background:var(--bot);border-top-left-radius:2px}
+.sample{text-align:center;font-size:.72rem;color:var(--muted);margin-top:10px;letter-spacing:.08em}
+section{padding:46px 0}
+.grid{display:grid;gap:16px;margin-top:26px}
+@media(min-width:700px){.grid{grid-template-columns:1fr 1fr}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:20px 22px}
+.card .ico{font-size:1.6rem;display:block;margin-bottom:8px}
+.card p{margin:0;color:var(--muted)}
+.steps{counter-reset:s;display:grid;gap:14px;margin-top:24px;padding:0;list-style:none}
+@media(min-width:800px){.steps{grid-template-columns:repeat(3,1fr)}}
+.steps li{background:var(--blue-soft);border-radius:18px;padding:20px 22px;counter-increment:s}
+.steps li:before{content:counter(s);display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--blue);color:#fff;font-weight:800;margin-bottom:10px}
+.trust{display:grid;gap:12px;margin-top:24px}
+@media(min-width:800px){.trust{grid-template-columns:repeat(4,1fr)}}
+.trust div{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px;font-weight:600;font-size:.95rem}
+.trust span{font-size:1.3rem;display:block;margin-bottom:6px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-top:10px}
+summary{font-weight:800;cursor:pointer}details p{color:var(--muted);margin:10px 0 0}
+.close{text-align:center;background:var(--ink);color:#fff;border-radius:28px;padding:44px 24px;margin:20px 0 40px}
+.close h2{color:#fff}.close p{color:#c9cbe6;margin:12px auto 24px;max-width:30em}
+footer{color:var(--muted);font-size:.85rem;padding:10px 0 30px;text-align:center}
+footer a{margin:0 8px}
+.sticky{position:fixed;left:0;right:0;bottom:0;transform:translateY(110%);transition:transform .25s ease;padding:12px 16px calc(12px + env(safe-area-inset-bottom,0px));background:rgba(247,246,251,.94);backdrop-filter:blur(8px);border-top:1px solid var(--line);display:flex;justify-content:center;z-index:5}
+.sticky .btn{width:100%;max-width:420px}
+.sticky.on{transform:none}
+@media(min-width:900px){.sticky{display:none}body{padding-bottom:0}}
+.callme{margin-top:26px;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:16px 18px;max-width:30em}
+.callme h3{font-size:1rem}.callme .sub{color:var(--muted);font-size:.92rem;margin:2px 0 12px}
+.callme .row{display:flex;gap:8px;flex-wrap:wrap}
+.callme .num{flex:1 1 210px;display:flex;align-items:center;border:1.5px solid var(--line);border-radius:12px;background:#fff;overflow:hidden}
+.callme .num span{padding:0 4px 0 12px;font-weight:700;color:var(--muted)}
+.callme input[type=tel]{flex:1;border:0;outline:0;font:inherit;font-size:1rem;padding:12px 12px 12px 4px;min-width:0;background:transparent}
+.callme .num:focus-within{border-color:var(--blue)}
+.callme button{display:block;width:100%;margin-top:12px;font:inherit;font-weight:800;font-size:.98rem;border:0;border-radius:12px;padding:12px 16px;background:var(--blue);color:#fff;cursor:pointer}
+.callme button[disabled]{opacity:.6;cursor:default}
+.callme label{display:flex;gap:8px;align-items:flex-start;font-size:.86rem;color:var(--muted);margin-top:10px;cursor:pointer;line-height:1.4}
+.callme label input{margin-top:3px;flex:none;width:16px;height:16px}
+.callme .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.callme .say{margin:10px 0 0;font-size:.92rem;font-weight:700;min-height:1.2em}
+.callme .say.ok{color:var(--wa)}.callme .say.err{color:#c2452f}
+
+
+.mini{background:var(--chat-bg);border-radius:14px;padding:10px;margin:14px 0 14px;display:flex;flex-direction:column;gap:6px}
+.mini .m{font-size:.86rem;max-width:92%}
+.try{align-self:flex-start}.card{display:flex;flex-direction:column}
+@media(min-width:900px){.grid{grid-template-columns:1fr 1fr 1fr}}
+.intro{padding:18px 0 6px}.intro p{color:var(--muted);font-size:1.08rem;margin:14px 0 0;max-width:36em}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav class="top"><a class="brand" href="/"><span class="logo"><svg width="20" height="20" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="32" r="12" fill="#f07360"/><path d="M22 72c0-18 12-26 28-26s28 8 28 26" stroke="#fff" stroke-width="11" fill="none" stroke-linecap="round"/></svg></span>MeetInTune</a></nav>
+<header class="intro">
+<span class="kicker">Free · On WhatsApp</span>
+<h1>What MeetInTune <em>can do</em></h1>
+<p>Tap <b>Try it</b> on anything below. WhatsApp opens with the message ready; just send it.</p>
+</header>
+<section style="padding-top:10px"><div class="grid"><article class="card"><span class="ico">🗓️</span><h3>Track periods and symptoms</h3><p>Tell it the date, a hot flush, a bad night. It keeps the dates and spots the pattern.</p>
+<div class="mini"><div class="m her">My period started today</div><div class="m bot">Noted: 38 days since the last one. I’ll keep watching the gaps.</div></div>
+<a class="btn btn-sm try" href="https://wa.me/918147494303?text=I%E2%80%99d%20like%20to%20track%20my%20periods%20and%20symptoms">Try it</a></article><article class="card"><span class="ico">🩸</span><h3>Blood reports, in plain words</h3><p>Send a photo or PDF. It says what is in range, what isn’t, and what to ask the doctor.</p>
+<div class="mini"><div class="m her">Vitamin D 14, TSH 5.8</div><div class="m bot">Vitamin D is low and TSH a little high. Worth asking your doctor about both.</div></div>
+<a class="btn btn-sm try" href="https://wa.me/918147494303?text=I%E2%80%99d%20like%20help%20understanding%20my%20blood%20report">Try it</a></article><article class="card"><span class="ico">⏰</span><h3>Medicine reminders</h3><p>It reminds you on WhatsApp at your time, with Done and Remind me later buttons.</p>
+<div class="mini"><div class="m her">Remind me to take thyroxine at 7 am daily</div><div class="m bot">Set: every day at 7 am.</div></div>
+<a class="btn btn-sm try" href="https://wa.me/918147494303?text=I%E2%80%99d%20like%20reminders%20for%20my%20medicines">Try it</a></article><article class="card"><span class="ico">📄</span><h3>A page for your doctor</h3><p>Before a visit, one page with your period gaps, symptoms, results and questions.</p>
+<div class="mini"><div class="m her">Gynae visit on Monday</div><div class="m bot">I’ll have your one-page summary ready on Sunday evening.</div></div>
+<a class="btn btn-sm try" href="https://wa.me/918147494303?text=Make%20a%20one-page%20summary%20for%20my%20next%20doctor%20visit">Try it</a></article><article class="card"><span class="ico">🍽️</span><h3>Meals, counted</h3><p>Snap your plate. It adds up protein and calories for the day.</p>
+<div class="mini"><div class="m her">2 roti, dal, sabzi</div><div class="m bot">About 18 g protein so far today. A bowl of curd would add 8 g.</div></div>
+<a class="btn btn-sm try" href="https://wa.me/918147494303?text=I%E2%80%99d%20like%20to%20track%20my%20meals%20and%20protein">Try it</a></article><article class="card"><span class="ico">🥗</span><h3>Diet chart and grocery list</h3><p>Send the dietitian’s chart. It follows it meal by meal and makes your grocery list.</p>
+<div class="mini"><div class="m her">Here is my diet chart</div><div class="m bot">Got it. Your grocery list for the week is ready.</div></div>
+<a class="btn btn-sm try" href="https://wa.me/918147494303?text=I%E2%80%99d%20like%20help%20following%20my%20diet%20chart%20and%20a%20grocery%20list">Try it</a></article><article class="card"><span class="ico">💧</span><h3>Water, sleep and weight</h3><p>Tap a button each morning or send “2 glasses”. It keeps the count and the trend.</p>
+<div class="mini"><div class="m her">Slept badly, up at 3</div><div class="m bot">Noted. That’s 3 bad nights this week.</div></div>
+<a class="btn btn-sm try" href="https://wa.me/918147494303?text=Please%20check%20on%20my%20sleep%20every%20morning">Try it</a></article><article class="card"><span class="ico">📊</span><h3>Your week, on one page</h3><p>Ask “show my week” for a chart of water, sleep, medicines and weight.</p>
+<div class="mini"><div class="m her">Show my week</div><div class="m bot">Here is your week: sleep better on 4 of 7 nights.</div></div>
+<a class="btn btn-sm try" href="https://wa.me/918147494303?text=Show%20my%20week">Try it</a></article><article class="card"><span class="ico">💊</span><h3>Know your options</h3><p>Ask what doctors actually use for a symptom, hormone and non-hormonal, before you see your doctor.</p>
+<div class="mini"><div class="m her">What do doctors use for hot flushes?</div><div class="m bot">There are hormone and non-hormone options. Here they are in plain words.</div></div>
+<a class="btn btn-sm try" href="https://wa.me/918147494303?text=What%20do%20doctors%20use%20for%20hot%20flushes%3F">Try it</a></article></div>
+<p class="sample">EXAMPLE CHATS</p></section>
+<footer>© 2026 MeetInTune · Not a medical service. In an emergency, call 112.<br>
+<a href="/">Home</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/contact.html">Contact</a><a href="/data-deletion.html">Delete my data</a></footer>
+</div>
+</body>
+</html>
