@@ -125,32 +125,9 @@ section{padding-block:72px}
 @media (max-width:520px){.moments{grid-template-columns:1fr}}
 .moment{background:var(--bg);border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:8px;min-width:0;border-top:4px solid var(--coral)}
 .moment q{font-family:var(--display);font-size:1.2rem;font-weight:700;quotes:"\201C" "\201D"}
-/* tabs vs reply */
-.vs{display:grid;grid-template-columns:1fr 1.1fr;gap:34px;align-items:center}
-.vs>div{min-width:0}
-@media (max-width:820px){.vs{grid-template-columns:1fr}}
 .seg{display:inline-flex;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:4px;gap:4px}
 .seg button{font:inherit;font-weight:800;font-size:.9rem;border:0;background:none;color:var(--muted);padding:8px 16px;border-radius:999px;cursor:pointer}
 .seg button[aria-pressed="true"]{background:var(--blue);color:var(--on-blue)}
-.browser{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--surface)}
-.tabsbar{display:flex;gap:4px;padding:8px;background:var(--bg);overflow:hidden}
-.tabsbar span{flex:0 0 auto;min-width:0;max-width:110px;font-size:.68rem;padding:6px 8px;border-radius:8px 8px 0 0;background:var(--surface);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--muted)}
-.gbody{padding:18px;display:flex;flex-direction:column;gap:10px;font-size:.9rem}
-.gbody .res{border-left:3px solid var(--line);padding-left:10px;color:var(--muted)}
-.gbody .res b{color:var(--blue);display:block}
-.reply{padding:18px;background:var(--chat-bg)}
-.reply .bubble{max-width:100%}
-/* tier list */
-.tiers{display:flex;flex-direction:column;gap:8px;margin-top:30px;max-width:760px;margin-inline:auto;width:100%}
-.tier{display:grid;grid-template-columns:64px 1fr;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--surface);text-align:left;font:inherit;color:inherit;padding:0;width:100%}
-.tier .lbl{display:grid;place-items:center;font-family:var(--display);font-weight:700;font-size:1.6rem;color:#1b1d3a}
-.tier .what{padding:14px 16px;font-weight:700;display:flex;align-items:center;gap:10px;min-width:0}
-.tier .what span{font-weight:500;color:var(--muted);font-size:.9rem}
-@media (max-width:620px){.tier .what{flex-wrap:wrap;gap:2px 8px}.tier .what span{flex-basis:100%}}
-.t-s .lbl{background:#ffd76a}.t-a .lbl{background:#ffb47a}.t-b .lbl{background:#ffd0b8}.t-c .lbl{background:#e7d7ff}.t-d .lbl{background:#cfe3ff}
-.t-s .what{color:var(--muted)}
-.t-s.revealed{border-color:var(--blue);box-shadow:0 10px 30px color-mix(in srgb,var(--blue) 25%,transparent)}
-.t-s.revealed .what{color:var(--ink)}
 /* features */
 .grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:34px}
 @media (max-width:880px){.grid3{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -186,13 +163,17 @@ footer nav{position:static;background:none;border:0;backdrop-filter:none;display
 .reveal.in{transform:none}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 .brand-logo{display:block;height:38px;width:auto}img.logo-dark{display:none}.final .btn:focus-visible{outline-color:var(--on-blue)}.notif .when .logo img{width:92%}@media (max-width:560px){.brand-logo{height:30px}}@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .logo-light{display:none}:root:not([data-theme="light"]) .logo-dark{display:block}}:root[data-theme="dark"] .logo-light{display:none}:root[data-theme="dark"] .logo-dark{display:block}.foot-logo{display:block;height:30px;width:auto;margin-bottom:10px}.logo img{width:78%;height:auto}
+
+@media (min-width:881px){.grid4{grid-template-columns:repeat(4,1fr)}}
+.composer>div{min-width:0}#draftText{overflow-wrap:anywhere}
+.maa-photo{position:absolute;z-index:1;left:-8%;top:8%;width:46%;height:auto;aspect-ratio:5/6;object-fit:cover;object-position:50% 20%;border-radius:999px 999px 28px 28px;box-shadow:-14px 14px 0 #1f7a76,0 24px 50px rgba(14,76,79,.16)}@media (min-width:621px){.stage .phone{justify-self:end;margin-right:0}}@media (max-width:900px){.maa-photo{left:0;width:min(46%,300px)}}@media (max-width:620px){.maa-photo{position:relative;left:auto;top:auto;width:64%;justify-self:start;object-position:50% 10%}.stage .phone{margin-top:-16%;justify-self:end}}
 </style>
 </head>
 <body>
 <nav aria-label="Main">
   <div class="wrap">
     <a class="brand" href="#top"><img class="brand-logo logo-light" src="/pilot/brand/meetintune-logo.svg" alt="MeetInTune" width="182" height="38"><img class="brand-logo logo-dark" src="/pilot/brand/meetintune-logo-cream.svg" alt="" width="182" height="38"> <small>for Maa</small></a>
-    <div class="navlinks"><a href="#story">How it works</a><a href="#what">What she gets</a><a href="#message">The message</a><a href="#faq">FAQ</a></div>
+    <div class="navlinks"><a href="#what">What she gets</a><a href="#message">The message</a><a href="#faq">FAQ</a></div>
     <a class="btn btn-wa btn-sm" href="#message"><span class="long">Send it to Maa</span><span class="short">Send to Maa</span></a>
   </div>
 </nav>
@@ -203,18 +184,19 @@ footer nav{position:static;background:none;border:0;backdrop-filter:none;display
       <span class="eyebrow">For daughters and sons who live far from Maa</span>
       <h1>Maa's reports, explained.<br><span class="hl">You, off duty.</span></h1>
       <p class="wow-line" aria-live="polite"><span id="wowText">Reads her blood report in simple Hindi. In a minute.</span></p>
-      <p class="hero-sub">Send Maa MeetInTune on WhatsApp. It reads her reports in simple Hindi, remembers every period date and gets her gynae visit ready. You go back to being her child, not her midnight lab assistant.</p>
+      <p class="hero-sub">Send Maa MeetInTune on WhatsApp. Her reports in simple Hindi, her period dates remembered, her doctor visit ready.</p>
       <div class="cta-row">
         <a class="btn btn-wa" id="heroSend" href="#message" target="_blank" rel="noopener"><svg class="wa-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.2z"/></svg>Send it to Maa</a>
         <a class="btn btn-ghost" href="#message">Change the message</a>
       </div>
-      <p class="fine">One tap from you. One tap from her. No app, no password, no tech-support calls.</p>
+      <p class="fine">One tap from you. One from her. No app, no password.</p>
       <div>
         <p class="fine" style="margin-bottom:8px;font-weight:700">Watch the story:</p>
         <div class="prompts" id="storyChips" role="group" aria-label="Choose a step of the story"></div>
       </div>
     </div>
     <div class="stage" id="story" aria-label="Sample WhatsApp story">
+      <img class="maa-photo" src="/pilot/images/page-maa.jpg" alt="A smiling woman in a silk saree using her phone" width="692" height="1000" fetchpriority="high">
       <div class="float f2"><b>Her periods</b>Gaps counted, every month</div>
       <div class="float f3"><b>Her report</b>Explained in Hindi, in a minute</div>
       <div class="phone">
@@ -235,40 +217,10 @@ footer nav{position:static;background:none;border:0;backdrop-filter:none;display
     <h2>You've heard all four. <span class="hl">Probably this week.</span></h2>
   </div>
   <div class="wrap moments">
-    <div class="moment reveal"><q>Report bhej di hai, dekh lena beta.</q><p class="muted">A blurry photo at 11 pm. You open 14 Google tabs and understand less than before.</p></div>
-    <div class="moment reveal"><q>Last period kab aaya tha?</q><p class="muted">The gynae asks. Maa looks at you. You look at the ceiling.</p></div>
-    <div class="moment reveal"><q>Bas umar ho rahi hai.</q><p class="muted">Bad nights, tiredness, mood swings. All brushed off as age.</p></div>
-    <div class="moment reveal"><q>Tum busy ho, rehne do.</q><p class="muted">You're in another city. You can't go to every appointment.</p></div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap vs">
-    <div>
-      <span class="eyebrow">Same report. Two nights.</span>
-      <h2 style="margin-top:10px">14 tabs. Zero answers. <span class="hl">Or one message.</span></h2>
-      <p class="lead" style="margin-top:14px">Flip the switch and pick your evening.</p>
-      <div class="seg" role="group" aria-label="Compare" style="margin-top:20px">
-        <button type="button" id="vs-g" data-v="g" aria-pressed="true">You, Googling</button>
-        <button type="button" id="vs-m" data-v="m" aria-pressed="false">MeetInTune</button>
-      </div>
-    </div>
-    <div id="vsBox" aria-live="polite"></div>
-  </div>
-</section>
-
-<section class="band">
-  <div class="wrap center">
-    <span class="eyebrow">A tier list nobody asked for</span>
-    <h2>How Maa stores her reports. <span class="hl">Ranked.</span></h2>
-    <p class="lead">Every family has a system. None of them work. Tap S tier.</p>
-  </div>
-  <div class="wrap tiers">
-    <button type="button" class="tier t-s" id="tierS" aria-pressed="false"><span class="lbl">S</span><span class="what" id="tierSText">Empty… for now. Tap to reveal.</span></button>
-    <div class="tier t-a"><span class="lbl">A</span><span class="what">The plastic folder <span>from 2014</span></span></div>
-    <div class="tier t-b"><span class="lbl">B</span><span class="what">The cupboard <span>under the sarees</span></span></div>
-    <div class="tier t-c"><span class="lbl">C</span><span class="what">Forwarded to 4 relatives <span>on WhatsApp</span></span></div>
-    <div class="tier t-d"><span class="lbl">D</span><span class="what">"Doctor ke paas hi hai" <span>(it is not)</span></span></div>
+    <div class="moment reveal"><q>Report bhej di hai, dekh lena beta.</q><p class="muted">A blurry photo at 11 pm.</p></div>
+    <div class="moment reveal"><q>Last period kab aaya tha?</q><p class="muted">The gynae asks. Maa looks at you.</p></div>
+    <div class="moment reveal"><q>Bas umar ho rahi hai.</q><p class="muted">Bad nights, brushed off as age.</p></div>
+    <div class="moment reveal"><q>Tum busy ho, rehne do.</q><p class="muted">You can't go to every appointment.</p></div>
   </div>
 </section>
 
@@ -276,15 +228,13 @@ footer nav{position:static;background:none;border:0;backdrop-filter:none;display
   <div class="wrap center">
     <span class="eyebrow">What Maa gets</span>
     <h2>Everything you'd do for her. <span class="hl">If you lived next door.</span></h2>
-    <p class="lead">One private WhatsApp chat. She types, sends a photo or a voice note, in Hindi, Hinglish or English.</p>
+    <p class="lead">One private WhatsApp chat. Text, photo or voice note, in Hindi, Hinglish or English.</p>
   </div>
-  <div class="wrap grid3">
-    <div class="feat reveal"><span class="ico">🧾</span><h3>Understand her reports</h3><p class="muted">What's in range, what isn't, what to ask the doctor. Send another months later and it says what changed.</p></div>
-    <div class="feat reveal"><span class="ico">📅</span><h3>Track her periods</h3><p class="muted">Gaps, her usual length, how late this one is. By her own cycle.</p><span class="say">"Period aaj aaya"</span></div>
-    <div class="feat reveal"><span class="ico">🍛</span><h3>Count her protein</h3><p class="muted">A photo becomes about-numbers for protein and calories, against her own goal.</p></div>
-    <div class="feat reveal"><span class="ico">⏰</span><h3>Never miss a pill</h3><p class="muted">Medicines, tests, walks. Even by a Hindi voice note.</p><span class="say">"Har Sunday 9 baje Vitamin D yaad dilana"</span></div>
-    <div class="feat reveal"><span class="ico">🤍</span><h3>Feel checked on</h3><p class="muted">It asks how she slept, sends a Sunday summary, and nudges her to see the doctor she keeps putting off.</p></div>
-    <div class="feat reveal"><span class="ico">🩺</span><h3>Walk in prepared</h3><p class="muted">Every period gap counted, each test with its cycle day, her questions. Ready to show.</p></div>
+  <div class="wrap grid3 grid4">
+    <div class="feat reveal"><span class="ico">🧾</span><h3>Her reports, explained</h3><p class="muted">What's in range, what isn't, what to ask.</p></div>
+    <div class="feat reveal"><span class="ico">📅</span><h3>Her periods, tracked</h3><p class="muted">Gaps counted, by her own cycle.</p><span class="say">"Period aaj aaya"</span></div>
+    <div class="feat reveal"><span class="ico">⏰</span><h3>Her pills, remembered</h3><p class="muted">Even from a Hindi voice note.</p><span class="say">"Har Sunday 9 baje Vitamin D yaad dilana"</span></div>
+    <div class="feat reveal"><span class="ico">🩺</span><h3>Ready for the doctor</h3><p class="muted">One page with her gaps, tests and questions.</p></div>
   </div>
 </section>
 
@@ -294,7 +244,6 @@ footer nav{position:static;background:none;border:0;backdrop-filter:none;display
       <span class="eyebrow">The message for Maa</span>
       <h2 style="margin-top:10px">We wrote the message. <span class="hl">You just hit send.</span></h2>
       <p class="lead" style="margin-top:14px">Pick her language. Tweak the words if you like. Her link is already inside.</p>
-      <p class="fine" style="margin-top:14px">Tip: send it right after a call, while she's in a good mood. Or set it up together on your next visit home.</p>
     </div>
     <div>
       <div class="seg" role="group" aria-label="Message language">
@@ -312,24 +261,12 @@ footer nav{position:static;background:none;border:0;backdrop-filter:none;display
   </div>
 </section>
 
-<section>
-  <div class="wrap center"><span class="eyebrow">Setting it up</span><h2>One minute. <span class="hl">Zero tech support calls.</span></h2></div>
-  <div class="wrap steps">
-    <div class="step reveal"><h3>You send it.</h3><p class="muted">Tap "Send it to Maa" and pick her chat. Done on your side.</p></div>
-    <div class="step reveal"><h3>She taps it.</h3><p class="muted">It opens a chat with MeetInTune. She presses send and can start straight away.</p></div>
-    <div class="step reveal"><h3>She sends a report.</h3><p class="muted">A photo from the plastic folder is enough. It explains it and remembers it for next time.</p></div>
-  </div>
-</section>
-
-<section class="band" id="faq">
+<section id="faq">
   <div class="wrap center"><span class="eyebrow">Questions children ask</span><h2>Before you send it</h2></div>
   <div class="wrap faq">
-    <details><summary>Is MeetInTune a doctor?</summary><p>No. It explains her reports and records in plain words, suggests simple things to try, and helps her get ready for her doctor. It never diagnoses or prescribes.</p></details>
-    <details><summary>Maa isn't good with technology. Will she manage?</summary><p>If she can send a photo or a voice note on WhatsApp, she can use MeetInTune. No app, no form, no password.</p></details>
-    <details><summary>Will I see her messages?</summary><p>No. It's her own private chat. If she wants you in the loop, she can forward you her Sunday summary or her doctor page.</p></details>
-    <details><summary>Which languages does it speak?</summary><p>Hindi, Hinglish and English. It replies in the language she writes in.</p></details>
-    <details><summary>Can I set it up from my phone for her?</summary><p>The chat needs to be on her own WhatsApp, so her history stays with her. You send the message; she taps the link once.</p></details>
-    <details><summary>Can I use it myself?</summary><p>Yes, if you're a woman in your 40s or 50s. That's who it's built for.</p></details>
+    <details><summary>Is MeetInTune a doctor?</summary><p>No. It explains in plain words and helps her get ready for her doctor. It never diagnoses or prescribes.</p></details>
+    <details><summary>Maa isn't good with technology. Will she manage?</summary><p>If she can send a photo or a voice note on WhatsApp, she can use it. No app, no password.</p></details>
+    <details><summary>Will I see her messages?</summary><p>No. It's her own private chat. She can forward you her doctor page if she likes.</p></details>
   </div>
 </section>
 
@@ -398,20 +335,11 @@ function stopAuto(){clearTimeout(timer);timer=null}
 auto();
 
 // rotating wow line
-const WOW=["Reads her blood report in simple Hindi. In a minute.","Remembers every period date. The gynae gets answers.","Nudges her to book the check-up she keeps postponing.","Listens at 3 am. You stay asleep in another city.","Always says \"aap\". Maa will approve."];
+const WOW=["Reads her blood report in simple Hindi. In a minute.","Remembers every period date. The gynae gets answers.","Listens at 3 am. You stay asleep in another city.","Always says \"aap\". Maa will approve."];
 let wi=0;const wt=document.getElementById('wowText');
 if(!matchMedia('(prefers-reduced-motion: reduce)').matches){setInterval(()=>{wt.classList.add('swap');setTimeout(()=>{wi=(wi+1)%WOW.length;wt.textContent=WOW[wi];wt.classList.remove('swap')},350)},2800)}
 
-// Googling vs MeetInTune
-const vsBox=document.getElementById('vsBox');
-const VS={g:'<div class="browser"><div class="tabsbar">'+["TSH high meaning","is TSH 4.6 bad","vitamin D 18 danger","haemoglobin 10.8 women 50","thyroid symptoms list","vitamin D tablets best","TSH normal range age","…11 more"].map(t=>'<span>'+t+'</span>').join('')+'</div><div class="gbody"><div class="res"><b>Forum, 2016</b>"Mine was 4.6 and I…" (you close the tab)</div><div class="res"><b>Some blog</b>"10 scary signs your thyroid is…"</div><div class="res"><b>Another blog</b>Says the opposite of the first one.</div><p style="font-weight:800">11:47 pm. You know less than when you started.</p></div></div>',
-        m:'<div class="browser"><div class="reply"><div class="bubble them">Zyada tar sab range mein hai 👍 Do cheezein:\n• Haemoglobin 10.8 se 11.9 hua, March se behtar.\n• Vitamin D 18 hai (range 30–100). Doctor se poochiye supplement lena chahiye ya nahi.<span class="t">8:03</span></div></div><div class="gbody"><p style="font-weight:800">8:03 pm. Maa knows what her report says. You\'re finally asleep.</p></div></div>'};
-function showVs(k){vsBox.innerHTML=VS[k];document.querySelectorAll('[data-v]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===k))}
-document.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>showVs(b.dataset.v));showVs('g');
 
-// tier list
-const tierS=document.getElementById('tierS');
-tierS.onclick=()=>{const on=tierS.getAttribute('aria-pressed')!=='true';tierS.setAttribute('aria-pressed',on);tierS.classList.toggle('revealed',on);document.getElementById('tierSText').innerHTML=on?'MeetInTune <span>every report explained, compared and remembered</span>':'Empty… for now. Tap to reveal.'};
 
 // message composer
 const drafts={

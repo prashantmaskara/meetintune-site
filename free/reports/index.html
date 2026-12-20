@@ -85,6 +85,12 @@ footer a{margin:0 8px}
 .callme .say.ok{color:var(--wa)}.callme .say.err{color:#b3261e}
 
 .brand-logo{display:block;height:36px;width:auto}.logo-dark{display:none}@media (max-width:560px){.brand-logo{height:30px}}.foot-logo{display:inline-block;height:28px;width:auto;margin-bottom:6px}.logo img{width:78%;height:auto}
+
+/* short ad page */
+@media(min-width:700px){.grid{grid-template-columns:repeat(3,1fr)}}
+.strip{display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:center;margin-top:28px;color:var(--muted);font-weight:700;font-size:.92rem}
+.phone{border-color:#0e2f31}.close p{color:#fff6e3;opacity:.9}.sticky{background:rgba(255,246,227,.95)}
+.stage{position:relative;padding:8px 0}.hero-photo{display:block;width:68%;max-width:340px;height:auto;aspect-ratio:5/6;object-fit:cover;border-radius:999px 999px 28px 28px;box-shadow:-14px 14px 0 #1f7a76,0 24px 50px rgba(14,76,79,.16)}.stage .phone{width:64%;max-width:330px;margin:-24% 0 0 auto;position:relative;z-index:2}@media(max-width:560px){.hero-photo{width:72%}.stage .phone{width:80%;margin-top:-20%}}
 </style>
 <script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version="2.0";n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,"script","https://connect.facebook.net/en_US/fbevents.js");fbq("init","2346768022831104");fbq("track","PageView");</script>
 <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2346768022831104&amp;ev=PageView&amp;noscript=1"></noscript>
@@ -94,13 +100,14 @@ footer a{margin:0 8px}
 <nav class="top"><a class="brand" href="/" aria-label="MeetInTune home"><img class="brand-logo logo-light" src="/pilot/brand/meetintune-logo.svg" alt="MeetInTune" width="182" height="38"></a><a class="btn btn-sm" href="https://wa.me/918147494303?text=Hi%20MeetInTune%21%20I%E2%80%99d%20like%20help%20understanding%20my%20blood%20reports.">Start free</a></nav>
 <header class="hero">
 <div>
-<span class="kicker">Free · On WhatsApp · English or हिंदी</span>
+<span class="kicker">On WhatsApp · English or हिंदी</span>
 <h1>Blood reports, <em>in plain words.</em></h1>
-<p class="lede">Send a photo or PDF of a report on WhatsApp. MeetInTune says what is in range, what isn’t and what to ask the doctor, in English or Hindi. Send the next one months later and it shows what changed.</p>
+<p class="lede">Send a photo of your report. Know what’s in range, what isn’t and what to ask the doctor.</p>
 <a class="btn" href="https://wa.me/918147494303?text=Hi%20MeetInTune%21%20I%E2%80%99d%20like%20help%20understanding%20my%20blood%20reports."><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>Start free on WhatsApp</a>
-<p class="micro"><span class="free">Free.</span> No app, no card. English, हिंदी or Hinglish.</p>
+<p class="micro">No app · English, हिंदी, Hinglish · Free during the beta</p>
 </div>
-<div>
+<div class="stage">
+<img class="hero-photo" src="/pilot/images/page-reports.jpg" alt="A smiling woman with short hair and glasses, wearing a shawl" width="1000" height="667" style="object-position:30% 30%" fetchpriority="high">
 <div class="phone" role="img" aria-label="A sample WhatsApp chat with MeetInTune">
 <div class="wa-head"><span class="logo"><img src="/pilot/brand/meetintune-icon.svg" alt=""></span><div>MeetInTune<small>online</small></div></div>
 <div class="msgs">
@@ -120,38 +127,22 @@ Want me to save questions about these for your doctor?</div>
 <section><div class="wrap">
 <h2>What it does for you</h2>
 <div class="grid">
-<div class="card"><span class="ico" aria-hidden="true">🧾</span><h3>Every value, explained</h3><p>What each one measures and whether it is inside the lab’s range. It never diagnoses.</p></div>
-<div class="card"><span class="ico" aria-hidden="true">📈</span><h3>Months apart, compared</h3><p>Different labs, different units: it lines them up. “Vitamin D 14 → 18, still below range.”</p></div>
-<div class="card"><span class="ico" aria-hidden="true">❓</span><h3>Questions for the doctor</h3><p>Anything out of range becomes a question saved for your next visit.</p></div>
-<div class="card"><span class="ico" aria-hidden="true">📅</span><h3>With the cycle day</h3><p>It notes which day of your cycle each test was taken, which doctors find useful.</p></div>
+<div class="card"><span class="ico" aria-hidden="true">🧾</span><h3>Every value, explained</h3><p>What it measures and whether it’s in range.</p></div>
+<div class="card"><span class="ico" aria-hidden="true">📈</span><h3>Months apart, compared</h3><p>“Vitamin D 14 → 18, still below range.”</p></div>
+<div class="card"><span class="ico" aria-hidden="true">❓</span><h3>Questions for the doctor</h3><p>Anything out of range becomes a question for your visit.</p></div>
 </div>
-</div></section>
-<section><div class="wrap">
-<h2>Start in under a minute</h2>
-<ol class="steps">
-<li><h3>Tap the button</h3>WhatsApp opens with a message already typed.</li>
-<li><h3>Press send</h3>You are in straight away. No form, no password.</li>
-<li><h3>Say what’s going on</h3>In your own words, a photo or a voice note. MeetInTune takes it from there.</li>
-</ol>
-<div class="trust">
-<div><span aria-hidden="true">🔒</span>Just you and MeetInTune. Never a group.</div>
-<div><span aria-hidden="true">🚫</span>No ads in the chat. Your information is never sold.</div>
-<div><span aria-hidden="true">🩺</span>Not a doctor. It never diagnoses or prescribes.</div>
-<div><span aria-hidden="true">🗑️</span>Send “Delete my data” to remove everything.</div>
-</div>
+<div class="strip"><span>🔒 Private, one-to-one</span><span>🩺 Not a doctor</span><span>🗑️ Delete anytime</span></div>
 </div></section>
 <section><div class="wrap">
 <h2>Questions</h2>
-<details><summary>Is it really free?</summary><p>Yes. MeetInTune is a free service for you: no card, no payment details, nothing to pay.</p></details>
-<details><summary>Is MeetInTune a doctor?</summary><p>No. It remembers, organises and explains in plain words, and helps you get the most from your own doctor. It never diagnoses or prescribes. In an emergency, call 112.</p></details>
-<details><summary>Who sees my messages?</summary><p>Just you and MeetInTune. It is never a group, your information is never sold, and you can send “Delete my data” at any time to remove everything.</p></details>
-<details><summary>Which languages?</summary><p>English, Hindi and Hinglish. It replies in the language you write in, and understands voice notes too.</p></details>
-<details><summary>Do I need to download anything?</summary><p>No. It is a chat on the WhatsApp you already have. Tap the button, press send, and you are in.</p></details>
+<details><summary>Is it a doctor?</summary><p>No. It explains and helps you prepare for your doctor. It never diagnoses or prescribes. In an emergency, call 112.</p></details>
+<details><summary>Who sees my messages?</summary><p>Just you and MeetInTune. Send “Delete my data” any time to remove everything.</p></details>
+<details><summary>Do I need an app?</summary><p>No. It works inside the WhatsApp you already have.</p></details>
 </div></section>
 <div class="wrap">
 <div class="close">
 <h2>Free on WhatsApp. Start now.</h2>
-<p>A capable big sister for your health, in the chat app you already use.</p>
+<p>In the WhatsApp you already use.</p>
 <a class="btn" href="https://wa.me/918147494303?text=Hi%20MeetInTune%21%20I%E2%80%99d%20like%20help%20understanding%20my%20blood%20reports."><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>Start free on WhatsApp</a>
 </div>
 <footer><img class="foot-logo" src="/pilot/brand/meetintune-logo.svg" alt="MeetInTune" width="134" height="28"><br>© 2026 MeetInTune · Not a medical service. In an emergency, call 112.<br>
