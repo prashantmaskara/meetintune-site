@@ -7,14 +7,14 @@
 <meta name="description" content="Everything MeetInTune can do for you on WhatsApp, free. Tap Try it on any one to start.">
 <meta property="og:title" content="MeetInTune · What it can do">
 <meta property="og:description" content="Everything MeetInTune can do for you on WhatsApp, free. Tap Try it on any one to start.">
-<meta property="og:image" content="https://meetintune.com/pilot/brand/intune-profile-1024.png">
-<link rel="icon" type="image/svg+xml" href="/pilot/brand/intune-profile.svg">
+<meta property="og:image" content="https://meetintune.com/pilot/brand/meetintune-share-logo.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/pilot/brand/favicon-48.png"><link rel="icon" type="image/png" sizes="32x32" href="/pilot/brand/favicon-32.png"><link rel="apple-touch-icon" href="/pilot/brand/apple-touch-icon.png">
 <link rel="stylesheet" href="/pilot/fonts-20261012.css">
 <style>
 @font-face{font-family:"Fraunces";font-style:normal;font-weight:600 700;font-display:swap;src:url(/pilot/images/fraunces-latin.woff2) format("woff2")}
 
-:root{--bg:#f7f6fb;--surface:#fff;--ink:#1b1d3a;--muted:#5d6080;--line:#e3e3ef;--blue:#4059dc;--blue-soft:#e8ebfd;
---coral:#f07360;--coral-soft:#fde9e5;--chat-bg:#efeae2;--her:#d9fdd3;--bot:#fff;--wa:#117e3f;
+:root{--bg:#fff6e3;--surface:#ffffff;--ink:#0e4c4f;--muted:#4b6466;--line:#eadfc9;--blue:#1f7a76;--blue-soft:#e2efec;
+--coral:#f4c330;--coral-soft:#fcecb8;--chat-bg:#efeae2;--her:#d9fdd3;--bot:#fff;--wa:#117e3f;
 --display:"Fraunces",Georgia,serif;--body:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55;padding-bottom:84px}
@@ -26,16 +26,16 @@ h2{font-family:var(--display);font-weight:700;font-size:clamp(1.6rem,4.5vw,2.3re
 h3{font-size:1.05rem;font-weight:800;margin-bottom:4px}
 .top{display:flex;align-items:center;justify-content:space-between;padding:16px 0}
 .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.12rem;text-decoration:none}
-.logo{width:34px;height:34px;border-radius:10px;background:var(--blue);display:grid;place-items:center}
+.logo{width:34px;height:34px;border-radius:10px;background:#fff6e3;border:1px solid var(--line);display:grid;place-items:center}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:800;border-radius:999px;text-decoration:none;background:var(--wa);color:#fff;padding:15px 26px;font-size:1.05rem;box-shadow:0 8px 24px rgba(17,126,63,.3)}
 .btn-sm{padding:9px 16px;font-size:.9rem;box-shadow:none}
 .hero{display:grid;gap:34px;padding:18px 0 46px;align-items:center}
 @media(min-width:900px){.hero{grid-template-columns:1.1fr .9fr;padding:40px 0 70px}}
-.kicker{display:inline-block;background:var(--coral-soft);color:#c2452f;font-weight:800;font-size:.85rem;padding:6px 12px;border-radius:999px;margin-bottom:16px}
+.kicker{display:inline-block;background:var(--coral-soft);color:#8a5d00;font-weight:800;font-size:.85rem;padding:6px 12px;border-radius:999px;margin-bottom:16px}
 .lede{font-size:1.12rem;color:var(--muted);margin:18px 0 26px;max-width:36em}
 .micro{color:var(--muted);font-size:.92rem;margin-top:12px}
 .free{display:inline-block;font-weight:800;color:var(--wa)}
-.phone{background:var(--chat-bg);border-radius:28px;padding:0 0 16px;max-width:380px;width:100%;margin:0 auto;box-shadow:0 30px 60px rgba(27,29,58,.18);overflow:hidden;border:8px solid #1b1d3a}
+.phone{background:var(--chat-bg);border-radius:28px;padding:0 0 16px;max-width:380px;width:100%;margin:0 auto;box-shadow:0 30px 60px rgba(14,76,79,.18);overflow:hidden;border:8px solid #1b1d3a}
 .wa-head{background:#075e54;color:#fff;display:flex;align-items:center;gap:10px;padding:12px 14px;font-weight:700}
 .wa-head .logo{width:34px;height:34px;border-radius:50%}
 .wa-head small{display:block;font-weight:500;opacity:.8;font-size:.75rem}
@@ -81,7 +81,7 @@ footer a{margin:0 8px}
 .callme label input{margin-top:3px;flex:none;width:16px;height:16px}
 .callme .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
 .callme .say{margin:10px 0 0;font-size:.92rem;font-weight:700;min-height:1.2em}
-.callme .say.ok{color:var(--wa)}.callme .say.err{color:#c2452f}
+.callme .say.ok{color:var(--wa)}.callme .say.err{color:#b3261e}
 
 
 .mini{background:var(--chat-bg);border-radius:14px;padding:10px;margin:14px 0 14px;display:flex;flex-direction:column;gap:6px}
@@ -89,11 +89,12 @@ footer a{margin:0 8px}
 .try{align-self:flex-start}.card{display:flex;flex-direction:column}
 @media(min-width:900px){.grid{grid-template-columns:1fr 1fr 1fr}}
 .intro{padding:18px 0 6px}.intro p{color:var(--muted);font-size:1.08rem;margin:14px 0 0;max-width:36em}
+.brand-logo{display:block;height:36px;width:auto}.logo-dark{display:none}@media (max-width:560px){.brand-logo{height:30px}}.foot-logo{display:inline-block;height:28px;width:auto;margin-bottom:6px}.logo img{width:78%;height:auto}
 </style>
 </head>
 <body>
 <div class="wrap">
-<nav class="top"><a class="brand" href="/"><span class="logo"><svg width="20" height="20" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="32" r="12" fill="#f07360"/><path d="M22 72c0-18 12-26 28-26s28 8 28 26" stroke="#fff" stroke-width="11" fill="none" stroke-linecap="round"/></svg></span>MeetInTune</a></nav>
+<nav class="top"><a class="brand" href="/" aria-label="MeetInTune home"><img class="brand-logo logo-light" src="/pilot/brand/meetintune-logo.svg" alt="MeetInTune" width="182" height="38"></a></nav>
 <header class="intro">
 <span class="kicker">Free · On WhatsApp</span>
 <h1>What MeetInTune <em>can do</em></h1>
@@ -119,7 +120,7 @@ footer a{margin:0 8px}
 <div class="mini"><div class="m her">What do doctors use for hot flushes?</div><div class="m bot">There are hormone and non-hormone options. Here they are in plain words.</div></div>
 <a class="btn btn-sm try" href="https://wa.me/918147494303?text=What%20do%20doctors%20use%20for%20hot%20flushes%3F">Try it</a></article></div>
 <p class="sample">EXAMPLE CHATS</p></section>
-<footer>© 2026 MeetInTune · Not a medical service. In an emergency, call 112.<br>
+<footer><img class="foot-logo" src="/pilot/brand/meetintune-logo.svg" alt="MeetInTune" width="134" height="28"><br>© 2026 MeetInTune · Not a medical service. In an emergency, call 112.<br>
 <a href="/">Home</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/contact.html">Contact</a><a href="/data-deletion.html">Delete my data</a></footer>
 </div>
 </body>

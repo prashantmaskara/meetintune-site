@@ -7,26 +7,26 @@
 <meta name="description" content="Maa won't download an app. She's already on WhatsApp. Send her MeetInTune: it explains her reports in simple Hindi, keeps her period dates and gets her ready for the doctor.">
 <meta property="og:title" content="Maa's reports, explained. You, off duty.">
 <meta property="og:description" content="Send her MeetInTune. It explains her reports in simple Hindi and remembers everything for her next doctor visit.">
-<meta property="og:image" content="https://meetintune.com/pilot/brand/intune-profile-1024.png">
-<link rel="icon" type="image/svg+xml" href="/pilot/brand/intune-profile.svg">
+<meta property="og:image" content="https://meetintune.com/pilot/brand/meetintune-share-logo.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/pilot/brand/favicon-48.png"><link rel="icon" type="image/png" sizes="32x32" href="/pilot/brand/favicon-32.png"><link rel="apple-touch-icon" href="/pilot/brand/apple-touch-icon.png">
 <link rel="stylesheet" href="/pilot/fonts-20261012.css">
 <style>
 @font-face{font-family:"Fraunces";font-style:normal;font-weight:600 700;font-display:swap;src:url(/pilot/images/fraunces-latin.woff2) format("woff2")}
 /* Layout: same system as the MeetInTune homepage. Hero with a playable 3-step story phone; tabs-vs-reply switch; tier list; what it does for her; message builder; steps; FAQ; closing CTA */
 :root{
-  --bg:#f7f6fb; --surface:#ffffff; --ink:#1b1d3a; --muted:#5d6080; --line:#e3e3ef;
-  --blue:#4059dc; --blue-soft:#e8ebfd; --coral:#f07360; --coral-soft:#fde9e5;
-  --chat-bg:#efeae2; --her:#d9fdd3; --bot:#ffffff; --wa:#117e3f; --coral-text:#c2452f; --green-text:#137a43; --on-blue:#ffffff;
+  --bg:#fff6e3; --surface:#ffffff; --ink:#0e4c4f; --muted:#4b6466; --line:#eadfc9;
+  --blue:#1f7a76; --blue-soft:#e2efec; --coral:#f4c330; --coral-soft:#fcecb8;
+  --chat-bg:#efeae2; --her:#d9fdd3; --bot:#ffffff; --wa:#117e3f; --coral-text:#8a5d00; --green-text:#137a43; --on-blue:#fff6e3;
   --display:"Fraunces",Georgia,serif; --body:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
-  --bg:#111327; --surface:#1a1d38; --ink:#eef0ff; --muted:#a9adcf; --line:#2c3058;
-  --blue:#7d8ff0; --blue-soft:#222850; --coral:#f58f7f; --coral-soft:#3a2328;
-  --chat-bg:#0e1a20; --her:#145c46; --bot:#1f2c33; --wa:#117e3f; --coral-text:#f58f7f; --green-text:#5fd39a; --on-blue:#111327; color-scheme:dark}}
+  --bg:#08393b; --surface:#0e4c4f; --ink:#fff6e3; --muted:#c9bba8; --line:#1e6466;
+  --blue:#f4c330; --blue-soft:#145a5c; --coral:#f4c330; --coral-soft:#164f4d;
+  --chat-bg:#0e1a20; --her:#145c46; --bot:#1f2c33; --wa:#117e3f; --coral-text:#f4c330; --green-text:#5fd39a; --on-blue:#0e4c4f; color-scheme:dark}}
 :root[data-theme="dark"]{
-  --bg:#111327; --surface:#1a1d38; --ink:#eef0ff; --muted:#a9adcf; --line:#2c3058;
-  --blue:#7d8ff0; --blue-soft:#222850; --coral:#f58f7f; --coral-soft:#3a2328;
-  --chat-bg:#0e1a20; --her:#145c46; --bot:#1f2c33; --wa:#117e3f; --coral-text:#f58f7f; --green-text:#5fd39a; --on-blue:#111327; color-scheme:dark}
+  --bg:#08393b; --surface:#0e4c4f; --ink:#fff6e3; --muted:#c9bba8; --line:#1e6466;
+  --blue:#f4c330; --blue-soft:#145a5c; --coral:#f4c330; --coral-soft:#164f4d;
+  --chat-bg:#0e1a20; --her:#145c46; --bot:#1f2c33; --wa:#117e3f; --coral-text:#f4c330; --green-text:#5fd39a; --on-blue:#0e4c4f; color-scheme:dark}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 img{max-width:100%}
@@ -48,13 +48,13 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px
 .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.15rem;text-decoration:none}
 .brand small{font-weight:700;font-size:.8rem;color:var(--coral-text);background:var(--coral-soft);padding:2px 8px;border-radius:999px;white-space:nowrap}
 @media (max-width:400px){.brand small{display:none}}
-.logo{width:34px;height:34px;border-radius:10px;background:var(--blue);display:grid;place-items:center}
+.logo{width:34px;height:34px;border-radius:10px;background:#fff6e3;border:1px solid var(--line);display:grid;place-items:center}
 .navlinks{display:flex;gap:22px;font-size:.95rem;font-weight:600}
 .navlinks a{text-decoration:none;color:var(--muted)}
 @media (max-width:760px){.navlinks{display:none}}
 .btn{display:inline-flex;align-items:center;gap:10px;font:inherit;font-weight:800;border:0;border-radius:999px;cursor:pointer;text-decoration:none;transition:transform .15s ease}
 .btn:hover{transform:translateY(-1px)}
-.btn:focus-visible,.chip:focus-visible,.seg button:focus-visible,summary:focus-visible,.tier:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.btn:focus-visible,.chip:focus-visible,.seg button:focus-visible,summary:focus-visible,.tier:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 .btn-wa{background:var(--wa);color:#fff;padding:14px 24px;font-size:1.02rem;box-shadow:0 8px 24px color-mix(in srgb,var(--wa) 35%,transparent)}
 .btn-ghost{background:var(--surface);color:var(--ink);border:1.5px solid var(--line);padding:12px 20px}
 .btn-sm{padding:9px 16px;font-size:.9rem;white-space:nowrap}
@@ -84,12 +84,12 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px
 .stage{position:relative;display:grid;place-items:center;min-height:700px}
 @media (max-width:900px){.stage{min-height:640px}}
 @media (max-width:620px){.stage{min-height:0;padding-block:26px 8px}}
-.phone{position:relative;z-index:2;width:min(330px,88vw);height:600px;border-radius:44px;background:#0d0d14;padding:12px;box-shadow:0 30px 70px rgba(27,29,58,.28)}
+.phone{position:relative;z-index:2;width:min(330px,88vw);height:600px;border-radius:44px;background:#0d0d14;padding:12px;box-shadow:0 30px 70px rgba(14,76,79,.28)}
 @media (max-width:900px){.phone{height:560px}}
 .screen{height:100%;border-radius:34px;overflow:hidden;display:flex;flex-direction:column;background:var(--chat-bg)}
 .wa-head{display:flex;align-items:center;gap:10px;padding:14px 14px 10px;background:var(--surface);border-bottom:1px solid var(--line)}
 .av{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-weight:800;color:#fff;flex:none}
-.av.maa{background:var(--coral)}.av.mi{background:var(--blue)}
+.av.maa{background:var(--coral);color:#0e4c4f}.av.mi{background:#fff6e3;border:1px solid var(--line)}.av img{width:78%;height:auto}
 .wa-name{font-weight:800;font-size:.95rem;line-height:1.1}
 .wa-status{font-size:.75rem;color:var(--green-text);font-weight:600}
 .chat{flex:1;overflow-y:auto;padding:14px 10px;display:flex;flex-direction:column;gap:8px}
@@ -103,11 +103,11 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px
 .typing{align-self:flex-start;background:var(--bot);border-radius:12px;padding:10px 14px;display:flex;gap:4px}
 .typing i{width:7px;height:7px;border-radius:50%;background:var(--muted);animation:blink 1s infinite}
 .typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
-.sample{position:absolute;top:22px;right:26px;z-index:3;font-size:.65rem;font-weight:800;letter-spacing:.08em;background:#c2452f;color:#fff;padding:3px 8px;border-radius:999px}
+.sample{position:absolute;top:22px;right:26px;z-index:3;font-size:.65rem;font-weight:800;letter-spacing:.08em;background:#8a5d00;color:#fff;padding:3px 8px;border-radius:999px}
 .step-tag{position:absolute;top:-14px;left:50%;transform:translateX(-50%);z-index:3;background:var(--ink);color:var(--bg);font-size:.75rem;font-weight:800;padding:5px 12px;border-radius:999px;white-space:nowrap}
 @keyframes pop{from{opacity:0;transform:translateY(6px) scale(.98)}to{opacity:1;transform:none}}
 @keyframes blink{0%,80%,100%{opacity:.25}40%{opacity:1}}
-.float{position:absolute;z-index:3;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:12px 14px;box-shadow:0 14px 34px rgba(27,29,58,.14);font-size:.82rem;max-width:200px;animation:bob 6s ease-in-out infinite}
+.float{position:absolute;z-index:3;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:12px 14px;box-shadow:0 14px 34px rgba(14,76,79,.14);font-size:.82rem;max-width:200px;animation:bob 6s ease-in-out infinite}
 .float b{display:block;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
 .f1{top:0;left:-10px}.f2{bottom:160px;right:-34px;animation-delay:-2s}.f3{bottom:0;left:-10px;animation-delay:-4s}
 @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
@@ -178,19 +178,20 @@ details[open] summary::after{content:"–"}
 details p{margin-top:10px;color:var(--muted)}
 .final{background:var(--blue);color:var(--on-blue);border-radius:32px;padding:56px 28px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:18px}
 .final h2{color:var(--on-blue)}
-.final .fine{color:var(--on-blue);opacity:.85}
+.final .fine{color:var(--on-blue)}
 footer{padding-block:34px;font-size:.88rem;color:var(--muted)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
 footer nav{position:static;background:none;border:0;backdrop-filter:none;display:flex;gap:16px;flex-wrap:wrap}
 .reveal{transform:translateY(18px);transition:transform .6s ease}
 .reveal.in{transform:none}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.brand-logo{display:block;height:38px;width:auto}img.logo-dark{display:none}.final .btn:focus-visible{outline-color:var(--on-blue)}.notif .when .logo img{width:92%}@media (max-width:560px){.brand-logo{height:30px}}@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .logo-light{display:none}:root:not([data-theme="light"]) .logo-dark{display:block}}:root[data-theme="dark"] .logo-light{display:none}:root[data-theme="dark"] .logo-dark{display:block}.foot-logo{display:block;height:30px;width:auto;margin-bottom:10px}.logo img{width:78%;height:auto}
 </style>
 </head>
 <body>
 <nav aria-label="Main">
   <div class="wrap">
-    <a class="brand" href="#top"><span class="logo"><svg width="20" height="20" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="32" r="12" fill="#f07360"/><path d="M22 72c0-18 12-26 28-26s28 8 28 26" stroke="#fff" stroke-width="11" fill="none" stroke-linecap="round"/></svg></span>MeetInTune <small>for Maa</small></a>
+    <a class="brand" href="#top"><img class="brand-logo logo-light" src="/pilot/brand/meetintune-logo.svg" alt="MeetInTune" width="182" height="38"><img class="brand-logo logo-dark" src="/pilot/brand/meetintune-logo-cream.svg" alt="" width="182" height="38"> <small>for Maa</small></a>
     <div class="navlinks"><a href="#story">How it works</a><a href="#what">What she gets</a><a href="#message">The message</a><a href="#faq">FAQ</a></div>
     <a class="btn btn-wa btn-sm" href="#message"><span class="long">Send it to Maa</span><span class="short">Send to Maa</span></a>
   </div>
@@ -343,7 +344,7 @@ footer nav{position:static;background:none;border:0;backdrop-filter:none;display
   </div>
 </section>
 
-<footer><div class="wrap"><span>© 2026 MeetInTune · Not a medical service. In an emergency, call 112.</span><nav aria-label="Footer"><a href="/">Home</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/contact.html">Contact</a><a href="/data-deletion.html">Delete my data</a></nav></div></footer>
+<footer><div class="wrap"><span><img class="foot-logo logo-light" src="/pilot/brand/meetintune-logo.svg" alt="MeetInTune" width="144" height="30"><img class="foot-logo logo-dark" src="/pilot/brand/meetintune-logo-cream.svg" alt="" width="144" height="30">© 2026 MeetInTune · Not a medical service. In an emergency, call 112.</span><nav aria-label="Footer"><a href="/">Home</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/contact.html">Contact</a><a href="/data-deletion.html">Delete my data</a></nav></div></footer>
 
 <script>
 // Her joining link. Add ?code=YOURCODE to this page's address once a code exists, and it goes into the link.
@@ -380,7 +381,7 @@ async function play(k){
   document.getElementById('stepTag').textContent=sc.tag;
   document.getElementById('waName').textContent=sc.who;
   const av=document.getElementById('av');av.className='av '+sc.av[1];
-  av.innerHTML=sc.av[1]==='mi'?'<svg width="18" height="18" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="32" r="12" fill="#f07360"/><path d="M22 72c0-18 12-26 28-26s28 8 28 26" stroke="#fff" stroke-width="12" fill="none" stroke-linecap="round"/></svg>':sc.av[0];
+  av.innerHTML=sc.av[1]==='mi'?'<img src="/pilot/brand/meetintune-icon.svg" alt="">':sc.av[0];
   document.querySelectorAll('[data-st]').forEach(c=>c.setAttribute('aria-pressed',c.dataset.st===k));
   for(const [who,text,extra] of sc.msgs){
     if(my!==run)return;

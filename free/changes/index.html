@@ -8,14 +8,14 @@
 <meta name="robots" content="noindex">
 <meta property="og:title" content="MeetInTune · Keep track of the changes, on WhatsApp">
 <meta property="og:description" content="Periods, sleep, mood, energy: text it to MeetInTune the way you’d tell a friend. It notes the date, counts it up and shows the pattern. Free on WhatsApp.">
-<meta property="og:image" content="https://meetintune.com/pilot/brand/intune-profile-1024.png">
-<link rel="icon" type="image/svg+xml" href="/pilot/brand/intune-profile.svg">
+<meta property="og:image" content="https://meetintune.com/pilot/brand/meetintune-share-logo.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/pilot/brand/favicon-48.png"><link rel="icon" type="image/png" sizes="32x32" href="/pilot/brand/favicon-32.png"><link rel="apple-touch-icon" href="/pilot/brand/apple-touch-icon.png">
 <link rel="stylesheet" href="/pilot/fonts-20261012.css">
 <style>
 @font-face{font-family:"Fraunces";font-style:normal;font-weight:600 700;font-display:swap;src:url(/pilot/images/fraunces-latin.woff2) format("woff2")}
 
-:root{--bg:#f7f6fb;--surface:#fff;--ink:#1b1d3a;--muted:#5d6080;--line:#e3e3ef;--blue:#4059dc;--blue-soft:#e8ebfd;
---coral:#f07360;--coral-soft:#fde9e5;--chat-bg:#efeae2;--her:#d9fdd3;--bot:#fff;--wa:#117e3f;
+:root{--bg:#fff6e3;--surface:#ffffff;--ink:#0e4c4f;--muted:#4b6466;--line:#eadfc9;--blue:#1f7a76;--blue-soft:#e2efec;
+--coral:#f4c330;--coral-soft:#fcecb8;--chat-bg:#efeae2;--her:#d9fdd3;--bot:#fff;--wa:#117e3f;
 --display:"Fraunces",Georgia,serif;--body:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55;padding-bottom:84px}
@@ -27,16 +27,16 @@ h2{font-family:var(--display);font-weight:700;font-size:clamp(1.6rem,4.5vw,2.3re
 h3{font-size:1.05rem;font-weight:800;margin-bottom:4px}
 .top{display:flex;align-items:center;justify-content:space-between;padding:16px 0}
 .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.12rem;text-decoration:none}
-.logo{width:34px;height:34px;border-radius:10px;background:var(--blue);display:grid;place-items:center}
+.logo{width:34px;height:34px;border-radius:10px;background:#fff6e3;border:1px solid var(--line);display:grid;place-items:center}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:800;border-radius:999px;text-decoration:none;background:var(--wa);color:#fff;padding:15px 26px;font-size:1.05rem;box-shadow:0 8px 24px rgba(17,126,63,.3)}
 .btn-sm{padding:9px 16px;font-size:.9rem;box-shadow:none}
 .hero{display:grid;gap:34px;padding:18px 0 46px;align-items:center}
 @media(min-width:900px){.hero{grid-template-columns:1.1fr .9fr;padding:40px 0 70px}}
-.kicker{display:inline-block;background:var(--coral-soft);color:#c2452f;font-weight:800;font-size:.85rem;padding:6px 12px;border-radius:999px;margin-bottom:16px}
+.kicker{display:inline-block;background:var(--coral-soft);color:#8a5d00;font-weight:800;font-size:.85rem;padding:6px 12px;border-radius:999px;margin-bottom:16px}
 .lede{font-size:1.12rem;color:var(--muted);margin:18px 0 26px;max-width:36em}
 .micro{color:var(--muted);font-size:.92rem;margin-top:12px}
 .free{display:inline-block;font-weight:800;color:var(--wa)}
-.phone{background:var(--chat-bg);border-radius:28px;padding:0 0 16px;max-width:380px;width:100%;margin:0 auto;box-shadow:0 30px 60px rgba(27,29,58,.18);overflow:hidden;border:8px solid #1b1d3a}
+.phone{background:var(--chat-bg);border-radius:28px;padding:0 0 16px;max-width:380px;width:100%;margin:0 auto;box-shadow:0 30px 60px rgba(14,76,79,.18);overflow:hidden;border:8px solid #1b1d3a}
 .wa-head{background:#075e54;color:#fff;display:flex;align-items:center;gap:10px;padding:12px 14px;font-weight:700}
 .wa-head .logo{width:34px;height:34px;border-radius:50%}
 .wa-head small{display:block;font-weight:500;opacity:.8;font-size:.75rem}
@@ -82,15 +82,16 @@ footer a{margin:0 8px}
 .callme label input{margin-top:3px;flex:none;width:16px;height:16px}
 .callme .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
 .callme .say{margin:10px 0 0;font-size:.92rem;font-weight:700;min-height:1.2em}
-.callme .say.ok{color:var(--wa)}.callme .say.err{color:#c2452f}
+.callme .say.ok{color:var(--wa)}.callme .say.err{color:#b3261e}
 
+.brand-logo{display:block;height:36px;width:auto}.logo-dark{display:none}@media (max-width:560px){.brand-logo{height:30px}}.foot-logo{display:inline-block;height:28px;width:auto;margin-bottom:6px}.logo img{width:78%;height:auto}
 </style>
 <script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version="2.0";n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,"script","https://connect.facebook.net/en_US/fbevents.js");fbq("init","2346768022831104");fbq("track","PageView");</script>
 <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2346768022831104&amp;ev=PageView&amp;noscript=1"></noscript>
 </head>
 <body>
 <div class="wrap">
-<nav class="top"><a class="brand" href="/"><span class="logo"><svg width="20" height="20" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="32" r="12" fill="#f07360"/><path d="M22 72c0-18 12-26 28-26s28 8 28 26" stroke="#fff" stroke-width="11" fill="none" stroke-linecap="round"/></svg></span>MeetInTune</a><a class="btn btn-sm" href="https://wa.me/918147494303?text=Hi%20MeetInTune%21%20I%E2%80%99d%20like%20to%20keep%20track%20of%20my%20periods%20and%20symptoms.">Start free</a></nav>
+<nav class="top"><a class="brand" href="/" aria-label="MeetInTune home"><img class="brand-logo logo-light" src="/pilot/brand/meetintune-logo.svg" alt="MeetInTune" width="182" height="38"></a><a class="btn btn-sm" href="https://wa.me/918147494303?text=Hi%20MeetInTune%21%20I%E2%80%99d%20like%20to%20keep%20track%20of%20my%20periods%20and%20symptoms.">Start free</a></nav>
 <header class="hero">
 <div>
 <span class="kicker">Free · On WhatsApp · No app to download</span>
@@ -101,7 +102,7 @@ footer a{margin:0 8px}
 </div>
 <div>
 <div class="phone" role="img" aria-label="A sample WhatsApp chat with MeetInTune">
-<div class="wa-head"><span class="logo"><svg width="20" height="20" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="32" r="12" fill="#f07360"/><path d="M22 72c0-18 12-26 28-26s28 8 28 26" stroke="#fff" stroke-width="11" fill="none" stroke-linecap="round"/></svg></span><div>MeetInTune<small>online</small></div></div>
+<div class="wa-head"><span class="logo"><img src="/pilot/brand/meetintune-icon.svg" alt=""></span><div>MeetInTune<small>online</small></div></div>
 <div class="msgs">
 <div class="m her">Woke up at 3 again, completely drenched. Period started today too</div>
 <div class="m bot">Noted for today: night sweats, and your period started.
@@ -152,7 +153,7 @@ Want me to add this to the page for your gynae?</div>
 <p>A capable big sister for your health, in the chat app you already use.</p>
 <a class="btn" href="https://wa.me/918147494303?text=Hi%20MeetInTune%21%20I%E2%80%99d%20like%20to%20keep%20track%20of%20my%20periods%20and%20symptoms."><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>Start free on WhatsApp</a>
 </div>
-<footer>© 2026 MeetInTune · Not a medical service. In an emergency, call 112.<br>
+<footer><img class="foot-logo" src="/pilot/brand/meetintune-logo.svg" alt="MeetInTune" width="134" height="28"><br>© 2026 MeetInTune · Not a medical service. In an emergency, call 112.<br>
 <a href="/">Home</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/contact.html">Contact</a><a href="/data-deletion.html">Delete my data</a></footer>
 </div>
 <div class="sticky" aria-hidden="true"><a class="btn" href="https://wa.me/918147494303?text=Hi%20MeetInTune%21%20I%E2%80%99d%20like%20to%20keep%20track%20of%20my%20periods%20and%20symptoms." tabindex="-1"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>Start free on WhatsApp</a></div>
